@@ -172,3 +172,20 @@ h2 {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+/* Novel sneak peek */
+.novel-grid { display: grid; grid-template-columns: minmax(180px, 280px) 1fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: center; }
+.cover {
+  aspect-ratio: 2 / 3;
+  display: flex; align-items: flex-end;
+  padding: 1.5rem;
+  border-radius: 4px 10px 10px 4px;
+  background: linear-gradient(160deg, #2f3fe4, #1a2033);
+  box-shadow: 8px 8px 0 var(--line);
+  color: #fff;
+}
+.cover span { font: 800 1.6rem/1.1 var(--display); letter-spacing: -0.02em; }
+.cover img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
+.novel-text h3 { font: 800 clamp(1.6rem, 4vw, 2.4rem) var(--display); margin: 0 0 0.5rem; letter-spacing: -0.02em; }
+.novel-status { color: var(--muted); font-style: italic; margin-top: 0; }
+.novel blockquote { margin: 1.5rem 0 2rem; padding-left: 1.25rem; border-left: 3px solid var(--accent); max-width: 55ch; font-size: 1.2rem; }
+@media (max-width: 700px) { .novel-grid { grid-template-columns: 1fr; } .cover { max-width: 220px; } }
