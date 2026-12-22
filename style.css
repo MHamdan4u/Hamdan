@@ -156,13 +156,13 @@ h2 {
 .btn {
   display: inline-block;
   font: 700 1rem var(--display);
-  padding: 0rem 0rem;
+  padding: 0rem 1.8rem;
   background: var(--accent); color: var(--accent-ink);
   border-radius: 999px; text-decoration: none;
   transition: transform 0.2s;
 }
 .btn:hover { transform: translateY(-2px); }
-.links { list-style: none; display: flex; gap: 1.5rem; padding: 0; margin: 2rem 0 0; flex-wrap: wrap; }
+.links { list-style: none; display: flex; gap: 1.5rem; padding: 1.5; margin: 2rem 0 0; flex-wrap: wrap; }
 .links a { color: var(--muted); }
 .links a:hover { color: var(--accent); }
 
