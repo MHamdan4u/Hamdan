@@ -177,7 +177,7 @@ h2 {
 .cover {
   aspect-ratio: 2 / 3;
   display: flex; align-items: flex-end;
-  padding: 0.9rem;
+  padding: 0rem;
   border-radius: 4px 10px 10px 4px;
   background: linear-gradient(160deg, #2f3fe4, #1a2033);
   box-shadow: 8px 8px 0 var(--line);
